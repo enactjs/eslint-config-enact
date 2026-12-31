@@ -2,6 +2,10 @@
 
 The following is a curated list of changes in the Enact eslint config:
 
+## [6.0.1] (December 31, 2026)
+
+* Updated dependencies.
+
 ## [6.0.0] (November 9, 2026)
 
 * Updated `eslint` to version 10.
